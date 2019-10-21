@@ -1,1 +1,0 @@
-<script>alert('Noice !');</script>
