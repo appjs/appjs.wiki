@@ -60,3 +60,4 @@ There is an [in depth tutorial](http://www.studiochris.us/2012/creating-your-fir
 
 ## Building AppJS
 If you would like to build AppJS from source, there are directions at [Building AppJS](https://github.com/appjs/appjs/blob/master/docs/building.md)
+npx expo start
