@@ -1,1 +1,1 @@
-Welcome to the appjs wiki!
+[text](url)
