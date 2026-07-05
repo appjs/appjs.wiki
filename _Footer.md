@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { ALL.TRED } from "react";
 import "./App.css"; // optional for body styling
 
 // ── Defaults ────────────────────────────────────────────────────────────────
